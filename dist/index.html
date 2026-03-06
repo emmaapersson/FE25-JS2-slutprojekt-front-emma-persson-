@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scrum Board</title>
+    <script type="module" crossorigin src="/assets/index-C4Hhk_lh.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B-COIizL.css">
+  </head>
+  <body>
+    <h1>Scrum Board</h1>
+    <section id="forms">
+      <section id="memberForm">
+        <h2>Add new member to the board</h2>
+        <form id="member-form">
+          <label for="member-name">Member Name:</label>
+          <input
+            type="text"
+            id="member-name"
+            placeholder="John/Jane Doe"
+            required
+          />
+
+          <label for="member-category">Team:</label>
+          <select name="team" id="member-category" required>
+            <option value="Frontend-dev">Frontend</option>
+            <option value="Backend-dev">Backend</option>
+            <option value="Design">Design</option>
+            <option value="Marketing">Marketing</option>
+          </select>
+          <button type="submit">Add Member</button>
+        </form>
+      </section>
+
+      <section id="assignmentForm">
+        <h2>Add new assignment to the board</h2>
+        <form id="assignment-form">
+          <label for="assignment-title">Assignment Title:</label>
+          <input
+            type="text"
+            id="assignment-title"
+            placeholder=" Title"
+            required
+          />
+
+          <label for="assignment-description">Description:</label>
+          <textarea
+            id="assignment-description"
+            placeholder="Text..."
+            required
+          ></textarea>
+
+          <label for="assignment-category">Team:</label>
+          <select name="team" id="assignment-category" required>
+            <option value="Frontend-dev">Frontend</option>
+            <option value="Backend-dev">Backend</option>
+            <option value="Design">Design</option>
+            <option value="Marketing">Marketing</option>
+          </select>
+          <button type="submit">Add Assignment</button>
+        </form>
+      </section>
+    </section>
+
+    <section class="board">
+      <div id="new-column" class="column">
+        <h2>New</h2>
+      </div>
+      <div id="doing-column" class="column">
+        <h2>Doing</h2>
+      </div>
+      <div id="done-column" class="column">
+        <h2>Done</h2>
+      </div>
+    </section>
+
+    <section id="team-list">
+      <h2>Team Members</h2>
+      <div id="teams-container"></div>
+    </section>
+  </body>
+</html>
